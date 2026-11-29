@@ -1,6 +1,6 @@
 name: 'GHA Workflow Guardian'
 description: 'Secure Docker action scanning GHA workflows for supply-chain risks, script injection, and excessive permissions.'
-author: 'MarketScout GHA Scaffolder'
+author: 'Audrey Walter-Evans'
 branding:
   icon: 'shield'
   color: 'green'
