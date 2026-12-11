@@ -68,7 +68,7 @@ jobs:
           tags: ${{ inputs.image_name }}:local-scan
 
       - name: Run Trivy Vulnerability Scanner
-        uses: aquasecurity/trivy-action@38b337fff0a2f984d5be173c99e3f633438167ec # master on 2026-08-16
+        uses: aquasecurity/trivy-action@475ab18123c21804f6ef7a5d0f5c80d7f136cc78 # master on 2026-08-16
         with:
           image-ref: ${{ inputs.image_name }}:local-scan
           format: 'sarif'
